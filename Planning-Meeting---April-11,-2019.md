@@ -1,4 +1,8 @@
-Agenda
+## Attendees
+
+- Joost van Ulden
+
+## Agenda
 
 1. Overview of project goals and objectives (Boyan)
 2. Current status of deliverables (All)
@@ -6,7 +10,7 @@ Agenda
 4. Discussion topics (All) – send to me prior to the meeting
 5. Scheduling of regular meetings (every two weeks?)
 
-Meeting Notes
+## Meeting Notes
 
 **Project Goals & Objectives**
 
