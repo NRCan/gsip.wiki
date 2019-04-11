@@ -1,12 +1,13 @@
 ## Attendees
 
-- Joost van Ulden
-- Mary Bucknell
-- Boyan Brodaric
-- Mark Sondheim
-- Heryk
-- Mark L
-
+- Boyan Brodaric (NRCan)
+- Héryk Julien (NRCan)
+_ James Kreft (USGS)
+- Joost van Ulden (NRCan)
+- Marie-Eve Martin (NRCan)
+- Mark Laguë (NRCan)
+- Mark Sondheim (NRCan)
+- Mary Bucknell (USGS)
 
 ## Agenda
 
