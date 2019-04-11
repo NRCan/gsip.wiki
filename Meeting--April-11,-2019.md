@@ -21,11 +21,14 @@
 
 **Project Goals & Objectives**
 
+*__High-level Goals__*
 - Link water data (i.e. hydrometric stations, wells, aquifers)
 - Platform for "Internet of Water" prototype
 - Cross border linkages (US & Canada)
   - Linking hydrologic features to the hydrometric stations etc.
   - Linking all features across the border
+
+*__2019 Objectives__*
 - Expansion of geographic area outside of the Richelieu (Great Lakes for example or BC)
 - Tools (improve landing page for features, application prototype, etc.)
   - maintaining linkages (automated ingest/harvest cross border repositories)
