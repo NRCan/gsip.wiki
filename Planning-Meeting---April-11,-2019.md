@@ -14,11 +14,19 @@
 
 **Project Goals & Objectives**
 
+- 
+
 **Deliverables Status**
+
+- 
 
 **Roles**
 
+- 
+
 **Topics Discussed**
+
+- 
 
 **Meeting Schedule**
 
