@@ -55,6 +55,6 @@
 ** Actions **
 
 - create an issue about the granularity of features issue (Mark S.)
-- provide a link to GSIP prototype (Joost)
-- provide access to project Wiki (Joost)
+- provide a link to GSIP prototype (Joost) __Done__ (link in repository readme)
+- provide access to project Wiki (Joost) __Done__
 - schedule follow-up planning meeting in 2 weeks via Doodle
