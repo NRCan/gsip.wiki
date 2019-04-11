@@ -33,7 +33,7 @@
 - Tools (improve landing page for features, application prototype, etc.)
   - maintaining linkages (automated ingest/harvest cross border repositories)
   - user-centred design for landing pages
-  - common ontology/vocabulary (e.g. HyFeatures)
+  - common ontology/vocabulary (e.g. HY_Features)
 - Establish a dialogue with other communities (e.g. fisheries)
 - Develop additional use cases
 
