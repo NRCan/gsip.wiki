@@ -52,7 +52,7 @@
 - Tech meeting every 2 weeks
 - USGS/NRCan coordination (???)
 
-** Actions **
+## Actions
 
 - create an issue about the granularity of features issue (Mark S.)
 - provide a link to GSIP prototype (Joost) __Done__ (link in repository readme)
