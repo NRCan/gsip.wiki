@@ -40,8 +40,8 @@
 
 **Roles**
 
-- Yves manager Groundwater Program
-- Boyan, project manager
+- Yves Michaud: Manager, Groundwater Program
+- Boyan Brodaric: Project Manager
 
 **Topics Discussed**
 
