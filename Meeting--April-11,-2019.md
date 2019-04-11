@@ -25,7 +25,7 @@
 - Link water data (i.e. hydrometric stations, wells, aquifers)
 - Platform for "Internet of Water" prototype
 - Cross border linkages (US & Canada)
-  - Linking hydrologic features to the hydrometric stations etc.
+  - Linking hydrologic features (defined in CHyF) to the hydrometric stations etc.
   - Linking all features across the border
 
 *__2019 Objectives__*
