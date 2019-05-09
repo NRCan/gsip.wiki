@@ -1,4 +1,4 @@
-# Attendees
+## Attendees
 
 - [ ] Julien, Héryk (NRCan/RNCan) <heryk.julien@canada.ca>
 - [ ] Laguë, Mark (NRCan/RNCan) <mark.lague@canada.ca>
@@ -15,7 +15,7 @@ This meeting will orient us all towards a common understanding of what is requir
 
 It is anticipated that the technology will maintain its “proof-of-concept” status for this FY with potential for an operationalized implementation in the future.
 
-# Agenda - Proposed
+## Agenda - Proposed
 
 1. Brainstorm – 40min
  * High-level use cases
@@ -40,4 +40,7 @@ https://pwgsc-nh.webex.com/meet/jvanuldenrcan.gc.ca
 Call-in toll-free number: 1-877-413-4788  (Canada) 
 Call-in number: 1-613-960-7514  (Canada) 
 Attendee access code: 904 84 83
+
+## Meeting Notes
+
 
