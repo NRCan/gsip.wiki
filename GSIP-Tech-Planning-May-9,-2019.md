@@ -15,15 +15,16 @@ This meeting will orient us all towards a common understanding of what is requir
 
 It is anticipated that the technology will maintain its “proof-of-concept” status for this FY with potential for an operationalized implementation in the future.
 
-## Agenda - Proposed
+## Agenda
 
-1. Brainstorm – 40m
+1. Relationship to SELFIE
+2. Brainstorm – 40m
   * High-level use cases
   * Roadmap
-2. Resourcing – 15min
+3. Resourcing – 15min
   * How much time does everyone has allocated to GSIP?
   * Determine available technical capacity
-3. Next steps – 5min
+4. Next steps – 5min
   * Schedule demos (5 min each): GSIP-CAN (Heryk J), GSIP-US (Dave B), CHYF (Mark S), ECCC-WFS (Tom  * K) (later this week???)
   * Schedule requirements elicitation meeting (later this week???)
 
