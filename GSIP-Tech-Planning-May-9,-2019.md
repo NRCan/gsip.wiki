@@ -56,6 +56,12 @@ It is anticipated that the technology will maintain its “proof-of-concept” s
 ** start with cross border rivers and aquifers
 ** interface to linkages? hypermedia document
 
+== Actions
+* Joost to summarize high-level use cases and distribute
+* Joost to follow up with meeting participants on item 2 of agenda
+* Joost to schedule demos after May 20th
+* Joost to schedule requirements elicitation meeting
+
 
 
 
