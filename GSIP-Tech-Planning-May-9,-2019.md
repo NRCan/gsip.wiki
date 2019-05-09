@@ -30,7 +30,7 @@ It is anticipated that the technology will maintain its “proof-of-concept” s
 ## Meeting Notes
 
 ### Relationship to SELFIE
-* GSIP Canada/U* portion of SELFIE - Tech
+* GSIP Canada/US portion of SELFIE - Technical component of collaboration
   * one implementation of many
 
 ### Climate Change Action Plan Deliverables
@@ -44,19 +44,19 @@ It is anticipated that the technology will maintain its “proof-of-concept” s
 * data integration (stream segments)
 
 ### Use Cases
-* link stream networks - via hypermedia (1)
-* link related things to stream networks (e.g. wells, aquifers, hydrometric stations) (2)
+* Primary: link stream networks - via hypermedia
+* Secondary: link related things to stream networks (e.g. wells, aquifers, hydrometric stations)
 * nodes, other jurisdictions should be able to spin up a node and linkages should be harvested...
 * interfaces?
 * API's?
 * SPARQL endpoint off the table/optional
 * harvest linkages via LD infrastructure (hypermedia)
 * centralized link repository 
-  * RDF on GitH*? Maintain own RDF files
-  * start with cross brder rivers and aquifers
+  * RDF on GitHub? Maintain own RDF files
+  * start with cross border rivers and aquifers
   * interface to linkages? hypermedia document
 
-== Actions
+### Actions
 * Joost to summarize high-level use cases and distribute
 * Joost to follow up with meeting participants on item 2 of agenda
 * Joost to schedule demos after May 20th
