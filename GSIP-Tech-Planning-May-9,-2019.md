@@ -1,14 +1,14 @@
 ## Attendees
 
-- [ ] Julien, Héryk (NRCan/RNCan)
-- [ ] Laguë, Mark (NRCan/RNCan)
-- [ ] Brodaric, Boyan (NRCan/RNCan)>
-- [ ] mbucknell@usgs.gov
-- [ ] Boisvert2, Eric (NRCan/RNCan)
-- [ ] dblodgett@usgs.gov
-- [ ] Sondheim, Mark (NRCAN/RNCAN)
+- [x] Julien, Héryk (NRCan/RNCan)
+- [x] Laguë, Mark (NRCan/RNCan)
+- [x] Brodaric, Boyan (NRCan/RNCan)
+- [x] Bucknell, Mary (USGS)
+- [x] Boisvert2, Eric (NRCan/RNCan)
+- [x] Blodgett, Dave (USGS)
+- [x] Sondheim, Mark (NRCAN/RNCAN)
 - [ ] Martin, Marie-Eve (NRCan/RNCan)
-- [ ] jkreft@usgs.gov
+- [x] Kreft, Jim (USGS)
 - [ ] Kralidis, Tom (EC)
 
 This meeting will orient us all towards a common understanding of what is required of the technology that will underpin GSIP this FY. 
@@ -28,5 +28,44 @@ It is anticipated that the technology will maintain its “proof-of-concept” s
  * Schedule requirements elicitation meeting (later this week???)
 
 ## Meeting Notes
+
+### Relationship to SELFIE
+* GSIP Canada/US portion of SELFIE - Tech
+** one implementation of many
+
+### Climate Change Action Plan Deliverables
+* last year of contribution
+* report at a high level to GC
+* develop prototype LD system that crosses Canada/US border - Proof of concept
+** FYE deliverable (March 31, 2020)
+
+### Challenges
+* technical integration
+* data integration (stream segments)
+
+### Use Cases
+* link stream networks - via hypermedia (1)
+* link related things to stream networks (e.g. wells, aquifers, hydrometric stations) (2)
+* nodes, other jurisdictions should be able to spin up a node and linkages should be harvested...
+* interfaces?
+* API's?
+* SPARQL endpoint off the table/optional
+* harvest linkages via LD infrastructure (hypermedia)
+* centralized link repository 
+** RDF on GitHub? Maintain own RDF files
+** start with cross border rivers and aquifers
+** interface to linkages? hypermedia document
+
+
+
+
+
+
+
+
+
+
+
+
 
 
