@@ -17,27 +17,27 @@ It is anticipated that the technology will maintain its “proof-of-concept” s
 
 ## Agenda - Proposed
 
-1. Brainstorm – 40min
- * High-level use cases
- * Roadmap
+1. Brainstorm – 40m
+  * High-level use cases
+  * Roadmap
 2. Resourcing – 15min
- * How much time does everyone have allocated to GSIP?
- * Determine available technical capacity
+  * How much time does everyone has allocated to GSIP?
+  * Determine available technical capacity
 3. Next steps – 5min
- * Schedule demos (5 min each): GSIP-CAN (Heryk J), GSIP-US (Dave B), CHYF (Mark S), ECCC-WFS (Tom K) (later this week???)
- * Schedule requirements elicitation meeting (later this week???)
+  * Schedule demos (5 min each): GSIP-CAN (Heryk J), GSIP-US (Dave B), CHYF (Mark S), ECCC-WFS (Tom  * K) (later this week???)
+  * Schedule requirements elicitation meeting (later this week???)
 
 ## Meeting Notes
 
 ### Relationship to SELFIE
-* GSIP Canada/US portion of SELFIE - Tech
-** one implementation of many
+* GSIP Canada/U* portion of SELFIE - Tech
+  * one implementation of many
 
 ### Climate Change Action Plan Deliverables
 * last year of contribution
 * report at a high level to GC
-* develop prototype LD system that crosses Canada/US border - Proof of concept
-** FYE deliverable (March 31, 2020)
+* develop prototype LD system that crosses Canada/US*order - Proof of concept
+  * FYE deliverable (March 31, 2020)
 
 ### Challenges
 * technical integration
@@ -52,9 +52,9 @@ It is anticipated that the technology will maintain its “proof-of-concept” s
 * SPARQL endpoint off the table/optional
 * harvest linkages via LD infrastructure (hypermedia)
 * centralized link repository 
-** RDF on GitHub? Maintain own RDF files
-** start with cross border rivers and aquifers
-** interface to linkages? hypermedia document
+  * RDF on GitH*? Maintain own RDF files
+  * start with cross brder rivers and aquifers
+  * interface to linkages? hypermedia document
 
 == Actions
 * Joost to summarize high-level use cases and distribute
