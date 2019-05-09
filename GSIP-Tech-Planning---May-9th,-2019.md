@@ -1,4 +1,4 @@
-Attendees
+# Attendees
 
 - [ ] Julien, Héryk (NRCan/RNCan) <heryk.julien@canada.ca>
 - [ ] Laguë, Mark (NRCan/RNCan) <mark.lague@canada.ca>
@@ -15,7 +15,7 @@ This meeting will orient us all towards a common understanding of what is requir
 
 It is anticipated that the technology will maintain its “proof-of-concept” status for this FY with potential for an operationalized implementation in the future.
 
-Agenda - Proposed
+# Agenda - Proposed
 
 1. Brainstorm – 40min
  * High-level use cases
