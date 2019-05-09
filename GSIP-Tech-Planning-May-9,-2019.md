@@ -59,7 +59,7 @@ It is anticipated that the technology will maintain its “proof-of-concept” s
 
 ### Actions
 * Joost to summarize high-level use cases and distribute
-* Joost to follow up with meeting participants on item 2 of agenda
+* Joost to follow up with meeting participants on item 3 of agenda
 * Joost to schedule demos after May 20th
 * Joost to schedule requirements elicitation meeting
 
