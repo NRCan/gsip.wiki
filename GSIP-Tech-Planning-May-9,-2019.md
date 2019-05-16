@@ -18,15 +18,15 @@ It is anticipated that the technology will maintain its “proof-of-concept” s
 ## Agenda
 
 1. Relationship to SELFIE
-2. Brainstorm – 40m
-  * High-level use cases
-  * Roadmap
-3. Resourcing – 15min
-  * How much time does everyone has allocated to GSIP?
-  * Determine available technical capacity
-4. Next steps – 5min
-  * Schedule demos (5 min each): GSIP-CAN (Heryk J), GSIP-US (Dave B), CHYF (Mark S), ECCC-WFS (Tom  * K) (later this week???)
-  * Schedule requirements elicitation meeting (later this week???)
+1. Brainstorm – 40min
+   1. High-level use cases
+   1. Roadmap
+1. Resourcing – 15min
+   1. How much time does everyone has allocated to GSIP?
+   1. Determine the available technical capacity
+1. Next steps – 5min
+   1. Schedule demos (5 min each): GSIP-CAN (Heryk J), GSIP-US (Dave B), CHYF (Mark S), ECCC-WFS (Tom  * K) (later this week???)
+   1. Schedule requirements elicitation meeting (later this week???)
 
 ## Meeting Notes
 
@@ -37,7 +37,7 @@ It is anticipated that the technology will maintain its “proof-of-concept” s
 ### Climate Change Action Plan Deliverables
 * last year of contribution
 * report at a high level to GC
-* develop prototype LD system that crosses Canada/US*order - Proof of concept
+* develop prototype LD system that crosses Canada/US border - Proof of concept
   * FYE deliverable (March 31, 2020)
 
 ### Challenges
