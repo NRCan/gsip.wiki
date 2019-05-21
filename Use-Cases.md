@@ -1,5 +1,6 @@
-Harvesting Use Case
+## Harvesting Use Case
 
+### Requirements:
 - use our linked data stack (avoid SPARQL)
   - "harvester" to be implemented as a non-information resource (NIR)
     - the alternative is to build a middleware that leverages SPARQL API
@@ -7,12 +8,12 @@ Harvesting Use Case
 - link content across domains using non-information URI
 - how do we expose the resources??? How about an info page? Support RDF or JSON-LD
 
-Issues:
+### Issues:
 
 - will they use our resolution model (i.e. info page???)
 - do we rely on /id/ URI template
 
-Implementation Notes
+### Implementation Notes:
  - the same linked data store, we’ll distinguish links using metadata
 
 
