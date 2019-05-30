@@ -36,8 +36,8 @@ Same linked data store, we’ll distinguish using metadata
 
 ### Next Steps:
 - joost to mock up landing page
-  - cross border linkages
-  - won't have representations
+  - links to other harvesters
+  - will have representations of cross border linkages
 
 harvester > representation(s) > cross-border relations
     |
