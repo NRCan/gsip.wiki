@@ -6,7 +6,7 @@
 - [x] Bucknell, Mary (USGS)
 - [x] Boisvert2, Eric (NRCan/RNCan)
 - [ ] Blodgett, Dave (USGS)
-- [ ] Sondheim, Mark (NRCAN/RNCAN)
+- [x] Sondheim, Mark (NRCAN/RNCAN)
 - [x] Kreft, Jim (USGS)
 - [x] van Ulden, Joost (NRCan)
 
@@ -17,27 +17,29 @@
 3.	Discussion – All
 4.	Planning next steps
 
+## Minutes
 
+### Status updates
 
-Status updates
-
-Boyan: Belgium meeting prep
+Boyan: 
+ - Belgium meeting prep
    - hold off until meeting to discuss harvesting proposal
-Eric/Heryk: working on harvester
-Jim: WFS 3.0 work requires resources (Tom K.?), Eric to connect Tom with Mary and Jim
+Eric/Heryk: 
+ - working on harvester/node prototype
+Jim: 
+ - WFS 3.0 work requires resources (Tom K.?)
+ - Eric to connect Tom K. with Mary and Jim
 
+### Planning next steps
 
-Prior to July
+Prior to July meeting in Quebec:
+ - prototype harvesting
+ - get more linkages (Jim/Mary/Dave)
 
-- prototype harvesting
-- get more linkages (Jim/Mary/Dave)
-
-
-July deliverables
-
-- nail down spec for harvesting mechanism (page)
-- inventory cross border linkages
-- discuss WFS 3.0 (Triplestore API???)
+July deliverables:
+ - nail down spec for harvesting mechanism (page)
+ - inventory cross border linkages
+ - discuss WFS 3.0 (Triplestore API???)
 
 Next Meeting - Week of June 17
 
