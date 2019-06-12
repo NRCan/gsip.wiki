@@ -1,14 +1,14 @@
 ## Attendees
 
-- [ ] Julien, Héryk (NRCan/RNCan)
+- [x] Julien, Héryk (NRCan/RNCan)
 - [ ] Laguë, Mark (NRCan/RNCan)
-- [ ] Brodaric, Boyan (NRCan/RNCan)
-- [ ] Bucknell, Mary (USGS)
-- [ ] Boisvert2, Eric (NRCan/RNCan)
+- [x] Brodaric, Boyan (NRCan/RNCan)
+- [x] Bucknell, Mary (USGS)
+- [x] Boisvert2, Eric (NRCan/RNCan)
 - [ ] Blodgett, Dave (USGS)
 - [ ] Sondheim, Mark (NRCAN/RNCAN)
-- [ ] Kreft, Jim (USGS)
-- [ ] van Ulden, Joost (NRCan)
+- [x] Kreft, Jim (USGS)
+- [x] van Ulden, Joost (NRCan)
 
 ## Agenda
 
@@ -17,4 +17,30 @@
 3.	Discussion – All
 4.	Planning next steps
 
+
+
+Status updates
+
+Boyan: Belgium meeting prep
+   - hold off until meeting to discuss harvesting proposal
+Eric/Heryk: working on harvester
+Jim: WFS 3.0 work requires resources (Tom K.?), Eric to connect Tom with Mary and Jim
+
+
+Prior to July
+
+- prototype harvesting
+- get more linkages (Jim/Mary/Dave)
+
+
+July deliverables
+
+- nail down spec for harvesting mechanism (page)
+- inventory cross border linkages
+- discuss WFS 3.0 (Triplestore API???)
+
+Next Meeting - Week of June 17
+
+- WFS 3.0 with Tom
+- Use case for WFS 3.0
 
