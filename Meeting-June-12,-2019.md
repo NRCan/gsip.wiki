@@ -41,7 +41,7 @@ July deliverables:
  - inventory cross border linkages
  - discuss WFS 3.0 (Triplestore API???)
 
-Next Meeting - Week of June 17
+Next Meeting - Week of June 17:
 
 - WFS 3.0 with Tom
 - Use case for WFS 3.0
