@@ -21,10 +21,9 @@ Provide a configurable solution that allows other agencies to join the network w
 
 ## Link Harvesting
 
-As the network expands it becomes critical to provide an automated process for harvesting linkages. Currently, we
+As the network expands it becomes critical to provide an automated process for harvesting linkages.
 - automate link harvesting
-- use existing linked data technologies
-
+- use existing linked data technologies (aka LOD Node)
 
 
 
