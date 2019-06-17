@@ -28,13 +28,13 @@ Eric/Heryk:
  - working on harvester/node prototype
 Jim: 
  - WFS 3.0 work requires resources (Tom K.?)
- - Eric to connect Tom K. with Mary and Jim
+ - Eric to connect Tom K. with Mary and Jim - COMPLETE
 
 ### Planning next steps
 
 Prior to July meeting in Quebec:
  - prototype harvesting
- - get more linkages (Jim/Mary/Dave)
+ - get more linkages (Jim/Mary/Dave) - COMPLETE
 
 July deliverables:
  - nail down spec for harvesting mechanism (page)
@@ -43,6 +43,6 @@ July deliverables:
 
 Next Meeting - Week of June 17:
 
-- WFS 3.0 with Tom
+- WFS 3.0 with Tom - COMPLETE
 - Use case for WFS 3.0
 
