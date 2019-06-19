@@ -1,3 +1,11 @@
+## Attendees
+
+- [x] Julien, Héryk (NRCan/RNCan)
+- [x] Laguë, Mark (NRCan/RNCan)
+- [x] Brodaric, Boyan (NRCan/RNCan)
+- [x] Boisvert2, Eric (NRCan/RNCan)
+- [x] Sondheim, Mark (NRCAN/RNCAN)
+
 Prior to the meeting in Quebec on the week of July 8th, it would be nice to have a functional harvesting prototype.
 
 With the LOD Node (aka “harvester”) concept generally accepted as the way forward we, can start prototyping an architecture to populate a database/triple store/graph store with cross-border linkages.
