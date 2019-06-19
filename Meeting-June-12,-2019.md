@@ -8,7 +8,7 @@
 - [ ] Blodgett, Dave (USGS)
 - [x] Sondheim, Mark (NRCAN/RNCAN)
 - [x] Kreft, Jim (USGS)
-- [x] van Ulden, Joost (NRCan)
+- [x] van Ulden, Joost (NRCan)[Chair]
 
 ## Agenda
 
