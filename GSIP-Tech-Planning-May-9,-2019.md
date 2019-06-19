@@ -10,6 +10,7 @@
 - [ ] Martin, Marie-Eve (NRCan/RNCan)
 - [x] Kreft, Jim (USGS)
 - [ ] Kralidis, Tom (EC)
+- [x] van Ulden, Joost (NRCAN/RNCAN) [Chair]
 
 This meeting will orient us all towards a common understanding of what is required of the technology that will underpin GSIP this FY. 
 
