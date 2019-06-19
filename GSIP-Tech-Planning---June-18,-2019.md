@@ -5,6 +5,7 @@
 - [x] Brodaric, Boyan (NRCan/RNCan)
 - [x] Boisvert2, Eric (NRCan/RNCan)
 - [x] Sondheim, Mark (NRCAN/RNCAN)
+- [x] van Ulden, Joost (NRCAN/RNCAN) [Chair]
 
 Prior to the meeting in Quebec on the week of July 8th, it would be nice to have a functional harvesting prototype.
 
@@ -19,4 +20,6 @@ Expected outcomes:
 -	A common understanding of what’s required to support the use case
 -	Enumeration of potential technologies
 -	Logical partitioning of effort and deliverables
+
+## Meeting Notes
 
