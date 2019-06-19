@@ -3,7 +3,7 @@
 - Boyan Brodaric (NRCan)
 - Héryk Julien (NRCan)
 - James Kreft (USGS)
-- Joost van Ulden (NRCan)
+- Joost van Ulden (NRCan)[Chair]
 - Marie-Eve Martin (NRCan)
 - Mark Laguë (NRCan)
 - Mark Sondheim (NRCan)
