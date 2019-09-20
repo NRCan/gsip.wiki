@@ -1,6 +1,6 @@
 ## Attendees
 
-- [x] Brodaric, Boyan (NRCan/RNCan)
+- [ ] Brodaric, Boyan (NRCan/RNCan)
 - [x] Bucknell, Mary (USGS)
 - [x] Boisvert2, Eric (NRCan/RNCan)
 - [ ] Blodgett, Dave (USGS)
