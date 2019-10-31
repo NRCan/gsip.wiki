@@ -40,8 +40,8 @@ Meet to discuss the potential for collaboration on a shared code-base for a next
  
 ### Next steps & action items
 
-* SPARQL - we need to know if this required.
-* Poke Tom K. on extension for JSON-LD
-* Jim K. to create shared Git repo - everyone to send Jim git username
-* Eric and Joost to get started on core user stories and document in shared Git repo
-* Joost to schedule a follow-up meeting
+* SPARQL - we need to know if this required. - DONE (issue added to repo)
+* Poke Tom K. on extension for JSON-LD - DONE (Oct. 31, 2019)
+* Jim K. to create shared Git repo - everyone to send Jim git username - DONE
+* Eric and Joost to get started on core user stories and document in shared Git repo - DONE
+* Joost to schedule a follow-up meeting - DONE
