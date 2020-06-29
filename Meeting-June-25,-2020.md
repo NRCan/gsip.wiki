@@ -45,5 +45,5 @@ Joost:
 
 ## Actions
 
-- Schedule another follow up meeting in a month (Joost)
-- Transfer repo to NRCan or GSIP (Joost)
+- ~Schedule another follow up meeting in a month (Joost)~ - DONE: Scheduled for July 23, 2020
+- ~Transfer repo to NRCan or GSIP (Joost)~ - DONE: Transferred to this repo
